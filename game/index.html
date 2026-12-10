@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>暴雨前的丰收 · Harvest Before the Storm</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10182a; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: 960px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #87ceeb; }
+  .hint { color: #8fa3c0; font: 13px/1.5 sans-serif; text-align: center; padding: 8px 12px 0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="640"></canvas>
+  <div class="hint">暴雨前的丰收 — 180 秒 · 12 块地 · 3 种作物。WASD / 方向键走路，点地块干活，1 / 2 / 3 选种子，空格干最近的地块，R 重开。完全离线，无网络请求。</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
